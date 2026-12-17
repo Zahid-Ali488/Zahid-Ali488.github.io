@@ -10,7 +10,7 @@ window.SITE = {
   stats: [
     ["+5", "years of BIM experience"],
     ["+3.5", "years on Saudi giga-projects"],
-    ["+200", "clashes resolved per project"],
+    ["+2000", "clashes resolved across projects"],
     ["+300", "coordinated shop drawings"],
     ["100%", "on-time BIM submissions"],
     ["25%", "time saved with own automation"]
