@@ -31,12 +31,13 @@ window.SITE = {
     },
     {
       id: "motorsport", title: "Motorsport Hotel Complex", place: "Qiddiya City, Riyadh",
-      firm: "Atelier 21", role: "BIM Coordinator", period: "2025 – present",
+      firm: "Atelier 21", role: "BIM Coordinator", period: "Late 2025 – present",
       scope: "Back-of-house finishes",
       did: [
-        "Coordinate back-of-house finishes models with structure and MEP in the federated ACC model",
-        "Track and close coordination issues through ACC Issues",
-        "Prepare models for weekly and monthly BIM submissions and client review"
+        "Coordinate architecture, structure, MEP and back-of-house finishes models in Navisworks and ACC",
+        "Populate the client's Asset Information Requirements with automated workflows",
+        "Take models and shop drawings through consultant and client review to approval",
+        "Run weekly and monthly BIM submissions alongside the Aquarabia team"
       ],
       figs: [],
       imgs: [["motor-render.jpg", "Motorsport hotel complex visualisation"], ["motor-federated.jpg", "Federated complex model in ACC"], ["motor-site.jpg", "Hotel towers and podium model"], ["motor-blocks.jpg", "Hotel blocks with roof structure and MEP"], ["motor-hotel.jpg", "Hotel block model"], ["motor-tower.jpg", "Tower model"]]
