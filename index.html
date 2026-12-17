@@ -264,8 +264,8 @@ document.querySelectorAll('.car').forEach(c=>{const t=c.querySelector('.track'),
   t.addEventListener('scroll',()=>{const i=Math.round(t.scrollLeft/t.clientWidth);d.forEach((x,k)=>x.classList.toggle('on',k==i))},{passive:true})});
 
 /* reveal and counters */
-const count=b=>{const m=b.dataset.n.match(/^([\d.]+)(.*)$/);if(!m||RM)return;const end=+m[1],dec=(m[1].split('.')[1]||'').length,t0=performance.now();
-  const tick=t=>{const k=Math.min(1,(t-t0)/1400),v=end*(1-(1-k)**3);b.textContent=v.toFixed(dec)+m[2];if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)};
+const count=b=>{const m=b.dataset.n.match(/^([^\d]*)([\d.]+)(.*)$/);if(!m||RM)return;const end=+m[2],dec=(m[2].split('.')[1]||'').length,t0=performance.now();
+  const tick=t=>{const k=Math.min(1,(t-t0)/1400),v=end*(1-(1-k)**3);b.textContent=m[1]+v.toFixed(dec)+m[3];if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)};
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll('b[data-n]').forEach(count);io.unobserve(x.target)}}),{threshold:.12,rootMargin:'0px 0px -30px 0px'}):null;
 const watch=root=>root.querySelectorAll('.rv:not(.in)').forEach(el=>io?io.observe(el):el.classList.add('in'));
 

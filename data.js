@@ -8,10 +8,10 @@ window.SITE = {
   linkedin: "https://www.linkedin.com/in/zahid-ali-34036021b",
   summary: "I coordinate architectural, structural, MEP, facade and interior models on Saudi giga-projects at Qiddiya and Red Sea Global. I run clash detection in Navisworks and Revizto, manage model information against client requirements, and take models through consultant and client review to approval. I also build my own Revit and Navisworks tools to make coordination faster.",
   stats: [
-    ["5+", "years of BIM experience"],
-    ["3.5+", "years on Saudi giga-projects"],
-    ["200+", "clashes resolved per project"],
-    ["300+", "coordinated shop drawings"],
+    ["+5", "years of BIM experience"],
+    ["+3.5", "years on Saudi giga-projects"],
+    ["+200", "clashes resolved per project"],
+    ["+300", "coordinated shop drawings"],
     ["100%", "on-time BIM submissions"],
     ["25%", "time saved with own automation"]
   ],
@@ -26,7 +26,7 @@ window.SITE = {
         "Take models and shop drawings through consultant and client review to approval",
         "Lead a 10+ person BIM and project team on weekly and monthly submissions"
       ],
-      figs: [["200+", "clashes resolved"], ["100%", "on-time submissions"], ["30%", "fewer coordination RFIs"]],
+      figs: [["+200", "clashes resolved"], ["100%", "on-time submissions"], ["30%", "fewer coordination RFIs"]],
       imgs: [["aqua-model.jpg", "Federated hotel model"], ["aqua-boh.jpg", "Back-of-house architectural model"], ["aqua-clash.jpg", "Clash isolated in Navisworks"]]
     },
     {
@@ -39,7 +39,7 @@ window.SITE = {
         "Modelled facade screens, canopies and cladding to LOD 400",
         "Produced 300+ RSG-approved shop drawings and trained project teams"
       ],
-      figs: [["300+", "shop drawings"], ["LOD 400", "facade models"], ["15%", "fewer estimation errors"]],
+      figs: [["+300", "shop drawings"], ["LOD 400", "facade models"], ["15%", "fewer estimation errors"]],
       imgs: [["amaala-resort.jpg", "Resort federated model in Revizto"], ["amaala-villa.jpg", "Villa facade model"], ["amaala-screen.jpg", "Circular screen model"], ["amaala-pavilion.jpg", "Pavilion cladding and frame"], ["amaala-canopy.jpg", "Canopy slat detail"]],
       sheets: [["amaala-sd1.jpg", "Hotel wing facade screen"], ["amaala-sd2.jpg", "Hotel balcony screen"], ["amaala-sd3.jpg", "Villa wall cladding"], ["amaala-sd4.jpg", "Hotel entrance canopy"]]
     },
