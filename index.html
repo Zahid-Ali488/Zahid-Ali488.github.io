@@ -306,7 +306,7 @@ const render=lg=>{lang=lg;L=T[lg];S=lg=='ar'?merge(EN,window.SITE_AR):EN;
 <div class="rv" style="--dl:.15s"><small class="k">${e(p.firm)} · ${e(p.period)}</small><h2>${e(p.title)}</h2><p class="pl">${e(p.place)}</p>
 <div class="meta">${/present/i.test(EN.projects.find(x=>x.id==p.id).period)?`<span class="live">${e(L.live)}</span>`:''}<span>${e(p.role)}</span><span>${e(p.scope)}</span></div>
 ${p.about?`<p class="about">${e(p.about)}</p>`:''}${p.facts?`<dl class="facts">${p.facts.map(([k,v])=>`<div><dt>${e(k)}</dt><dd>${e(v)}</dd></div>`).join('')}</dl>`:''}<h3 class="wid">${e(L.did)}</h3><ul>${p.did.map(d=>`<li>${e(d)}</li>`).join('')}</ul>${p.link?`<a class="plink" href="${e(p.link[0])}" target="_blank" rel="noopener">${e(p.link[1])} ↗</a>`:''}<div class="figs">${(p.figs||[]).map(([n,l])=>`<div><b>${e(n)}</b><span>${e(l)}</span></div>`).join('')}</div></div></article>`).join('');
-  const v=S.tools.video,vid=v?`<video class="qtv" src="${e(v)}" poster="assets/qt-revit-ribbon.jpg" muted loop playsinline preload="metadata" ${RM?'controls':'autoplay'} aria-label="${e(L.video)}"></video>`:'';
+  const v=S.tools.video,vid=v?`<video class="qtv" src="${e(v)}" poster="assets/qt-video-poster.jpg" muted loop playsinline preload="metadata" controls ${RM?'':'autoplay'} aria-label="${e(L.video)}"></video>`:'';
   $('tools').innerHTML=`<div><small style="color:var(--coral);font-weight:600">${e(L.own)}</small><h2 style="margin:8px 0">Quick Tools</h2><p style="color:var(--mute);margin:0">${e(S.tools.intro)}</p><div class="tl2">${S.tools.items.map(([t,d])=>`<div><b>${e(t)}</b><p>${e(d)}</p></div>`).join('')}</div></div><div>${vid}${car(S.tools.imgs,true)}</div>`;
 
   $('summary').textContent=S.summary;

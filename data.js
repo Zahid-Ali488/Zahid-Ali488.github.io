@@ -87,7 +87,7 @@ window.SITE = {
   ],
   tools: {
     // short screen recording, e.g. "assets/quicktools.mp4"; leave empty to hide
-    video: "",
+    video: "assets/quicktools.mp4",
     intro: "Quick Tools is my own add-in suite for Revit and Navisworks Manage, built on the .NET API. It puts the set-up, data and clash-review steps I repeat on every project one click away.",
     items: [
       ["Clash section box", "Fits a section box around a clash or selection in Navisworks and saves the viewpoint."],
