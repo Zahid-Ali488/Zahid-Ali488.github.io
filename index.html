@@ -95,7 +95,7 @@ a:focus-visible,button:focus-visible,figure:focus-visible{outline:3px solid #fff
 .proj small.k{color:var(--coral);font-weight:600}.proj h2{margin:8px 0 6px}.proj .pl{color:var(--mute);margin:0}
 .proj ul{padding-left:18px;margin:16px 0}.proj li{margin:6px 0}
 .figs{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px}.figs b{font:700 28px/1 Sora;display:block;color:var(--coral)}.figs span{font-size:14px;color:var(--mute)}
-.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.meta span{background:var(--deep);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px}
+.meta .live{background:var(--coral)!important;color:#1b0d08;border-color:var(--coral)!important;font-weight:600}.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.meta span{background:var(--deep);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px}
 .car{position:relative}
 .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px;scrollbar-width:none;background:#fff}
 .track::-webkit-scrollbar{display:none}
@@ -247,7 +247,7 @@ const car=(key,list,fit)=>`<div class="car"><div class="track">${list.map(([f,c]
 <div class="dots">${list.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div></div>`;
 $('plist').innerHTML=S.projects.map(p=>`<article class="proj${CI?'':' noimg'}">${CI?`<div class="rv">${car(p.id,p.imgs.concat(p.sheets||[]))}</div>`:''}
 <div class="rv" style="--dl:.15s"><small class="k">${e(p.firm)} · ${e(p.period)}</small><h2>${e(p.title)}</h2><p class="pl">${e(p.place)}</p>
-<div class="meta"><span>${e(p.role)}</span><span>${e(p.scope)}</span></div>
+<div class="meta">${/present/i.test(p.period)?'<span class="live">Ongoing</span>':''}<span>${e(p.role)}</span><span>${e(p.scope)}</span></div>
 <ul>${p.did.map(d=>`<li>${e(d)}</li>`).join('')}</ul><div class="figs">${(p.figs||[]).map(([n,l])=>`<div><b>${e(n)}</b><span>${e(l)}</span></div>`).join('')}</div></div></article>`).join('');
 $('tools').innerHTML=`<div><small style="color:var(--coral);font-weight:600">Own software</small><h2 style="margin:8px 0">Quick Tools</h2><p style="color:var(--mute);margin:0">${e(S.tools.intro)}</p><div class="tl2">${S.tools.items.map(([t,d])=>`<div><b>${e(t)}</b><p>${e(d)}</p></div>`).join('')}</div></div>${car('t',S.tools.imgs,true)}`;
 
