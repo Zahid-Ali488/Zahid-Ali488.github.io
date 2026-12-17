@@ -30,6 +30,18 @@ window.SITE = {
       imgs: [["aqua-model.jpg", "Federated hotel model"], ["aqua-boh.jpg", "Back-of-house architectural model"], ["aqua-clash.jpg", "Clash isolated in Navisworks"]]
     },
     {
+      id: "motorsport", title: "Motorsport Hotel Complex", place: "Qiddiya City, Riyadh",
+      firm: "Atelier 21", role: "BIM Coordinator", period: "2025 – present",
+      scope: "Back-of-house finishes",
+      did: [
+        "Coordinate back-of-house finishes models with structure and MEP in the federated ACC model",
+        "Track and close coordination issues through ACC Issues",
+        "Prepare models for weekly and monthly BIM submissions and client review"
+      ],
+      figs: [],
+      imgs: [["motor-render.jpg", "Motorsport hotel complex visualisation"], ["motor-federated.jpg", "Federated complex model in ACC"], ["motor-site.jpg", "Hotel towers and podium model"], ["motor-blocks.jpg", "Hotel blocks with roof structure and MEP"], ["motor-hotel.jpg", "Hotel block model"], ["motor-tower.jpg", "Tower model"]]
+    },
+    {
       id: "amaala", title: "Four Seasons AMAALA", place: "Red Sea Global, Al Wajh",
       firm: "IKK Group", role: "BIM Architect / Coordinator", period: "2024 – 2025",
       scope: "Facade package: screens, canopies and cladding (RSG approved)",

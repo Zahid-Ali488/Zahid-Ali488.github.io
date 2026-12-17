@@ -179,7 +179,7 @@ footer p{margin:8px 0 0}
 <section class="view" id="v-projects" data-v="projects">
   <div class="band"><div class="wrap">
     <h2 class="rv">Projects and my role</h2>
-    <p class="lead rv">Three Saudi projects, what I was responsible for, and what it delivered.</p>
+    <p class="lead rv">Four Saudi projects, what I was responsible for, and what it delivered.</p>
     <div id="plist"></div>
     <div class="tools rv" id="tools"></div>
   </div></div>
@@ -226,6 +226,7 @@ $('stats').innerHTML=S.stats.map(([n,l],i)=>`<div class="rv" style="--dl:${i*.08
 const P=Object.fromEntries(S.projects.map(p=>[p.id,p])),items=[];
 const CI=S.clientImages!==false;
 if(CI){P.aquarabia.imgs.forEach(([f,c])=>items.push([f,c,'Aquarabia, Qiddiya','coord']));
+P.motorsport.imgs.forEach(([f,c])=>items.push([f,c,'Motorsport complex, Qiddiya','coord']));
 P.amaala.imgs.forEach(([f,c],i)=>items.push([f,c,'Four Seasons AMAALA',i==0?'coord':'facade']));
 P.amaala.sheets.forEach(([f,c])=>items.push([f,c+' · shop drawing','Four Seasons AMAALA','facade']));
 P.souq7.imgs.forEach(([f,c])=>items.push([f,c,'SOUQ 7, Jeddah','coord']));}
@@ -247,7 +248,7 @@ const car=(key,list,fit)=>`<div class="car"><div class="track">${list.map(([f,c]
 $('plist').innerHTML=S.projects.map(p=>`<article class="proj${CI?'':' noimg'}">${CI?`<div class="rv">${car(p.id,p.imgs.concat(p.sheets||[]))}</div>`:''}
 <div class="rv" style="--dl:.15s"><small class="k">${e(p.firm)} · ${e(p.period)}</small><h2>${e(p.title)}</h2><p class="pl">${e(p.place)}</p>
 <div class="meta"><span>${e(p.role)}</span><span>${e(p.scope)}</span></div>
-<ul>${p.did.map(d=>`<li>${e(d)}</li>`).join('')}</ul><div class="figs">${p.figs.map(([n,l])=>`<div><b>${e(n)}</b><span>${e(l)}</span></div>`).join('')}</div></div></article>`).join('');
+<ul>${p.did.map(d=>`<li>${e(d)}</li>`).join('')}</ul><div class="figs">${(p.figs||[]).map(([n,l])=>`<div><b>${e(n)}</b><span>${e(l)}</span></div>`).join('')}</div></div></article>`).join('');
 $('tools').innerHTML=`<div><small style="color:var(--coral);font-weight:600">Own software</small><h2 style="margin:8px 0">Quick Tools</h2><p style="color:var(--mute);margin:0">${e(S.tools.intro)}</p><div class="tl2">${S.tools.items.map(([t,d])=>`<div><b>${e(t)}</b><p>${e(d)}</p></div>`).join('')}</div></div>${car('t',S.tools.imgs,true)}`;
 
 $('summary').textContent=S.summary;
