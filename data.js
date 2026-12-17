@@ -20,6 +20,9 @@ window.SITE = {
       id: "aquarabia", title: "Aquarabia Water Park Hotel", place: "Qiddiya City, Riyadh",
       firm: "Atelier 21", role: "BIM Coordinator", period: "2025 – present",
       scope: "Interior fit-out and back-of-house finishes",
+      about: "A 400-room hotel at the centre of the Qiddiya masterplan, with villas set on a parking and back-of-house podium. Concept design by OMTO Architects.",
+      facts: [["Type", "Hospitality"], ["Client", "Qiddiya"], ["Size", "25,000 sqm GFA"], ["My services", "BIM coordination, fit-out and BOH finishes"], ["Stage", "Ongoing"]],
+      link: ["https://www.omtoarchitects.com/qiddiya", "Project page (OMTO Architects)"],
       did: [
         "Coordinate architecture, structure, MEP and interior models in Navisworks and ACC",
         "Populate the client's Asset Information Requirements with automated workflows",
@@ -33,6 +36,9 @@ window.SITE = {
       id: "motorsport", title: "Motorsport Hotel Complex", place: "Qiddiya City, Riyadh",
       firm: "Atelier 21", role: "BIM Coordinator", period: "Late 2025 – present",
       scope: "Back-of-house finishes",
+      about: "A hotel and residential complex overlooking the Speed Park circuit in Qiddiya, with a main tower rising to 136 m. Opening is planned for 2034.",
+      facts: [["Type", "Hospitality and residential"], ["Client", "Qiddiya"], ["Size", "65,000+ sqm"], ["Keys", "257 rooms + 65 apartments"], ["My services", "BIM coordination, BOH finishes"], ["Stage", "Ongoing"]],
+      link: ["https://www.hoteliermiddleeast.com/saudi-arabia/qiddiya-reveals-257-room-motorsport-hotel-near-formula-one-venue", "Project news (Hotelier Middle East)"],
       did: [
         "Coordinate architecture, structure, MEP and back-of-house finishes models in Navisworks and ACC",
         "Populate the client's Asset Information Requirements with automated workflows",
@@ -46,6 +52,9 @@ window.SITE = {
       id: "amaala", title: "Four Seasons AMAALA", place: "Red Sea Global, Al Wajh",
       firm: "IKK Group", role: "BIM Architect / Coordinator", period: "2024 – 2025",
       scope: "Facade package: screens, canopies and cladding (RSG approved)",
+      about: "A five-star resort and residences at Triple Bay, AMAALA, on the Red Sea coast, with rooms, suites and private pool villas.",
+      facts: [["Type", "Luxury resort and residences"], ["Client", "Red Sea Global (AMAALA)"], ["My services", "BIM coordination, facade package"], ["Stage", "Open"]],
+      link: ["https://www.amaala.com/en/resorts/four-seasons-resort-and-residences-amaala", "Resort page (AMAALA)"],
       did: [
         "Led multidisciplinary coordination to a construction-ready facade model",
         "Prepared and managed the BIM Execution Plan to ISO 19650",
@@ -60,6 +69,9 @@ window.SITE = {
       id: "souq7", title: "SOUQ 7", place: "Jeddah",
       firm: "East Delta Saudi", role: "BIM Architect", period: "2023 – 2024",
       scope: "Open-air mall: architecture for tender and construction",
+      about: "A shopping, dining and entertainment destination in Jeddah's Al Jamiah district, with over 3,000 shops, restaurants and entertainment zones and parking for over 7,000 cars.",
+      facts: [["Type", "Retail and leisure"], ["Client", "Azad Properties"], ["Size", "3,000+ shops and outlets"], ["My services", "BIM architecture, tender and construction"], ["Stage", "Open"]],
+      link: ["https://souq7.sa/en/home/", "Project website (SOUQ 7)"],
       did: [
         "Built high-LOD architectural models: shell, shopfronts, atrium and canopies",
         "Federated architecture, structure and MEP for weekly coordination",
