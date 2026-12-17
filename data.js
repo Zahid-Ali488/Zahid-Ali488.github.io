@@ -6,6 +6,9 @@ window.SITE = {
   location: "Riyadh, Saudi Arabia",
   email: "shamicreators488@gmail.com",
   linkedin: "https://www.linkedin.com/in/zahid-ali-34036021b",
+  cv: "assets/Zahid_Ali_CV.pdf",
+  // GoatCounter site code (e.g. "zahidali"); leave empty for no analytics
+  analytics: "zahid-ali488",
   summary: "I coordinate architectural, structural, MEP, facade and interior models on Saudi giga-projects at Qiddiya and Red Sea Global. I run clash detection in Navisworks and Revizto, manage model information against client requirements, and take models through consultant and client review to approval. I also build my own Revit and Navisworks tools to make coordination faster.",
   stats: [
     ["+5", "years of BIM experience"],
@@ -83,6 +86,8 @@ window.SITE = {
     }
   ],
   tools: {
+    // short screen recording, e.g. "assets/quicktools.mp4"; leave empty to hide
+    video: "",
     intro: "Quick Tools is my own add-in suite for Revit and Navisworks Manage, built on the .NET API. It puts the set-up, data and clash-review steps I repeat on every project one click away.",
     items: [
       ["Clash section box", "Fits a section box around a clash or selection in Navisworks and saves the viewpoint."],

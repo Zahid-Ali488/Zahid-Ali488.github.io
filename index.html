@@ -8,13 +8,18 @@
 <meta name="description" content="Zahid Ali, BIM Coordinator and SCE-registered architect in Riyadh. Model coordination, clash detection and BIM delivery on Saudi giga-projects.">
 <meta name="theme-color" content="#072a30">
 <link rel="icon" href="assets/portrait.jpg">
+<link rel="canonical" href="https://zahid-ali488.github.io/">
 <meta property="og:title" content="Zahid Ali · BIM Coordinator and Architect">
 <meta property="og:description" content="Model coordination, clash detection and BIM delivery on Saudi giga-projects.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://zahid-ali488.github.io/assets/og.jpg">
+<meta property="og:url" content="https://zahid-ali488.github.io/">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Zahid Ali","alternateName":"زاهد علي","jobTitle":"BIM Coordinator","description":"BIM Coordinator and SCE-registered architect in Riyadh, coordinating models on Saudi giga-projects.","url":"https://zahid-ali488.github.io/","image":"https://zahid-ali488.github.io/assets/portrait.jpg","sameAs":["https://www.linkedin.com/in/zahid-ali-34036021b","https://github.com/Zahid-Ali488"],"address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"worksFor":{"@type":"Organization","name":"Atelier 21"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Engineering and Technology, Peshawar"},"knowsAbout":["Building Information Modelling","Clash detection","Autodesk Revit","Autodesk Navisworks","ISO 19650","Revizto","Autodesk Construction Cloud"],"knowsLanguage":["en","ur"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0b3a41;--deep:#072a30;--ink:#f1f6f5;--mute:#a9c6c4;--line:#1d545b;--coral:#ff7a59;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;min-width:0}
@@ -52,7 +57,7 @@ a:focus-visible,button:focus-visible,figure:focus-visible{outline:3px solid #fff
 @keyframes fadeOut{to{opacity:0}}
 
 .hero{position:relative;min-height:min(88vh,820px);display:grid;align-items:end;background:#06252a;overflow:hidden}
-.hero .bg{position:absolute;inset:-6% 0 0;width:100%;height:106%;object-fit:cover;opacity:.78;animation:kb 2.2s var(--ease) both;will-change:transform}
+.hero .bg{position:absolute;inset:-6% 0 0;width:100%;height:106%;object-fit:cover;object-position:50% 40%;opacity:.78;animation:kb 2.2s var(--ease) both;will-change:transform}
 @keyframes kb{from{transform:scale(1.12);opacity:0}to{transform:scale(1);opacity:.78}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,42,48,0) 25%,rgba(7,42,48,.96) 92%);pointer-events:none}
 .hero .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:end}
@@ -93,7 +98,7 @@ a:focus-visible,button:focus-visible,figure:focus-visible{outline:3px solid #fff
 .proj{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start;padding:clamp(32px,5vw,64px) 0;border-top:1px solid var(--line);margin-top:28px}
 .proj>.rv:first-child{position:sticky;top:90px}.proj:nth-child(even)>.rv:first-child{order:2}.proj.noimg{grid-template-columns:minmax(0,1fr)}
 .proj small.k{color:var(--coral);font-weight:600}.proj h2{margin:8px 0 6px}.proj .pl{color:var(--mute);margin:0}
-.proj ul{padding-left:18px;margin:16px 0}.proj li{margin:6px 0}
+.proj ul{padding-inline-start:18px;margin:16px 0}.proj li{margin:6px 0}
 .figs{display:flex;gap:26px;flex-wrap:wrap;margin-top:18px}.figs b{font:700 28px/1 Sora;display:block;color:var(--coral)}.figs span{font-size:14px;color:var(--mute)}
 .about{margin:14px 0 0;color:#d5e6e4}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;background:var(--deep);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0 0}
@@ -102,16 +107,18 @@ a:focus-visible,button:focus-visible,figure:focus-visible{outline:3px solid #fff
 .plink{display:inline-flex;align-items:center;min-height:44px;color:var(--coral);font-weight:600;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}.plink:hover{border-color:var(--coral)}
 .meta .live{background:var(--coral)!important;color:#1b0d08;border-color:var(--coral)!important;font-weight:600}.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.meta span{background:var(--deep);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px}
 .car{position:relative}
-.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px;scrollbar-width:none;background:#fff}
+.track{direction:ltr;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px;scrollbar-width:none;background:#fff}
 .track::-webkit-scrollbar{display:none}
 .track figure{flex:0 0 100%;margin:0;scroll-snap-align:start;position:relative;cursor:zoom-in}
 .track img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .track figcaption{position:absolute;left:12px;bottom:12px;background:rgba(7,42,48,.85);padding:6px 12px;border-radius:8px;font-size:14px}
-.cbtn{position:absolute;top:50%;width:44px;height:44px;margin-top:-22px;border-radius:50%;border:0;background:rgba(7,42,48,.85);color:#fff;font-size:22px;line-height:1;cursor:pointer;transition:background .2s,transform .2s}
+.cbtn{direction:ltr;position:absolute;top:50%;width:44px;height:44px;margin-top:-22px;border-radius:50%;border:0;background:rgba(7,42,48,.85);color:#fff;font-size:22px;line-height:1;cursor:pointer;transition:background .2s,transform .2s}
 .cbtn:hover{background:var(--coral);color:#1b0d08;transform:scale(1.08)}
 .car .cbtn{margin-top:-40px}
 .cbtn.p{left:10px}.cbtn.n{right:10px}
-.dots{display:flex;gap:6px;justify-content:center;margin-top:12px;height:8px}
+.cbtn::before{content:"";display:block;width:11px;height:11px;margin:auto;border:solid currentColor;border-width:0 0 2.5px 2.5px;transform:translateX(2px) rotate(45deg)}
+.cbtn.n::before{transform:translateX(-2px) rotate(-135deg)}
+.dots{direction:ltr;display:flex;gap:6px;justify-content:center;margin-top:12px;height:8px}
 .dots i{width:8px;height:8px;border-radius:4px;background:var(--line);transition:width .35s var(--ease),background .35s}
 .dots i.on{width:24px;background:var(--coral)}
 .tools{background:var(--deep);border-radius:16px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:24px;align-items:start}
@@ -121,17 +128,17 @@ a:focus-visible,button:focus-visible,figure:focus-visible{outline:3px solid #fff
 .tl2 b{display:block}.tl2 p{margin:2px 0 0;font-size:14px;color:var(--mute)}
 
 .cvg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:32px}
-.time{position:relative;padding-left:30px}
-.time::before{content:"";position:absolute;left:7px;top:6px;bottom:30px;width:2px;background:var(--line)}
-.time .bar{position:absolute;left:7px;top:6px;width:2px;bottom:30px;background:var(--coral);transform-origin:top;transform:scaleY(0);transition:transform 1.6s var(--ease) .2s}
+.time{position:relative;padding-inline-start:30px}
+.time::before{content:"";position:absolute;inset-inline-start:7px;top:6px;bottom:30px;width:2px;background:var(--line)}
+.time .bar{position:absolute;inset-inline-start:7px;top:6px;width:2px;bottom:30px;background:var(--coral);transform-origin:top;transform:scaleY(0);transition:transform 1.6s var(--ease) .2s}
 .time.in .bar{transform:scaleY(1)}
 .time article{position:relative;padding:0 0 28px}
-.time article::before{content:"";position:absolute;left:-28px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--coral)}
+.time article::before{content:"";position:absolute;inset-inline-start:-28px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--coral)}
 .time small{color:var(--coral);font-weight:600}.time h3{font-size:21px;margin:4px 0 2px}.time p{margin:0;color:var(--mute);font-size:15px}
 .card{background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
 .card h3{font-size:19px;margin-bottom:12px}
 .cert{padding:10px 0;border-top:1px solid var(--line)}.cert:first-child{border-top:0;padding-top:0}.cert small{display:block;color:var(--mute)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:var(--bg);border-radius:6px;padding:5px 12px;font-size:14px;transition:background .2s,color .2s}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{unicode-bidi:plaintext;background:var(--bg);border-radius:6px;padding:5px 12px;font-size:14px;transition:background .2s,color .2s}
 .chips span:hover{background:var(--coral);color:#1b0d08}
 
 footer{background:var(--coral);color:#1b0d08}footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end}
@@ -146,45 +153,56 @@ footer p{margin:8px 0 0}
 #lb figcaption{color:#fff;margin-top:12px}#lb figcaption span{color:var(--mute);margin-left:8px}
 #lb .x{position:absolute;top:12px;right:16px}
 #lb .cbtn{position:fixed}
+.lang{font:600 15px 'IBM Plex Sans Arabic',Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:none;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
+.lang:hover{border-color:var(--coral)}
+picture{display:contents}
+.qtv{display:block;width:100%;border-radius:14px;background:#000;margin-bottom:14px;aspect-ratio:16/9}
+.cvhead{display:flex;gap:16px;flex-wrap:wrap;align-items:end;justify-content:space-between}
+[dir=rtl] body,[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .filters button,[dir=rtl] .wid{font-family:'IBM Plex Sans Arabic',Inter,sans-serif}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{line-height:1.3}
+[dir=rtl] .stats b,[dir=rtl] .figs b{direction:ltr;text-align:right}
+[dir=rtl] .track figcaption{direction:rtl}
 .mock{position:fixed;left:12px;bottom:12px;z-index:30;background:#1b0d08;color:#ffd9cf;font-size:13px;padding:6px 12px;border-radius:8px;opacity:.9;pointer-events:none}
 
 @media(max-width:820px){.proj,.tools,.cvg{grid-template-columns:minmax(0,1fr)}.proj>.rv:first-child{position:static}.proj:nth-child(even)>.rv:first-child{order:0}.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .me{width:96px;height:96px;order:-1}nav .logo span{display:none}#lb{padding:64px 12px 24px}}
-@media(max-width:520px){.tabs a{padding:10px 12px}nav .btn{display:none}}
+@media(max-width:520px){.tabs a{padding:10px 11px;font-size:15px}nav .btn{display:none}.lang{padding:0 10px;font-size:14px}nav .wrap{gap:4px}}
+@media(max-width:380px){[dir=rtl] nav .logo{display:none}[dir=rtl] .tabs{margin-inline-end:auto}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}.time .bar{transform:none}}
 </style>
 </head>
 <body>
 <nav id="nav"><div class="wrap">
-  <a class="logo" href="#work"><img src="assets/portrait.jpg" alt=""><span>Zahid Ali</span></a>
-  <div class="tabs" id="tabs"><span class="pill" id="pill"></span><a href="#work">Work</a><a href="#projects">Projects</a><a href="#cv">CV</a></div>
-  <a class="btn" href="#contact" style="margin-left:8px">Contact</a>
+  <a class="logo" href="#work"><img src="assets/portrait.jpg" alt=""><span data-t="name">Zahid Ali</span></a>
+  <div class="tabs" id="tabs"><span class="pill" id="pill"></span><a href="#work" data-t="tWork">Work</a><a href="#projects" data-t="tProj">Projects</a><a href="#cv" data-t="tCv">CV</a></div>
+  <button class="lang" id="lang" type="button" lang="ar">عربي</button>
+  <a class="btn" href="#contact" style="margin-inline-start:8px" data-t="contact">Contact</a>
 </div></nav>
 
 <main>
 <section class="view" id="v-work" data-v="work">
   <header class="hero">
-    <img class="bg" id="hbg" src="assets/amaala-resort.jpg" alt="" data-alt="assets/design-landscape-resort.jpg">
+    <picture><source type="image/webp" sizes="100vw" srcset="assets/w/aqua-hero-800.webp 800w, assets/w/aqua-hero-1600.webp 1600w, assets/w/aqua-hero.webp 1920w"><img class="bg" id="hbg" src="assets/aqua-hero.jpg" alt="" fetchpriority="high"></picture>
     <div class="wrap band">
-      <div><small class="up d1">BIM Coordinator · Architect · Riyadh</small><h1 class="up d2">Zahid Ali</h1>
-      <p class="up d3">Coordinating architecture, structure, MEP, facade and interior models on Saudi giga-projects, from first clash run to client approval.</p>
-      <div class="up d4" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#projects">See projects</a><a class="btn o" href="#cv">View CV</a></div></div>
-      <img class="me up d5" src="assets/portrait.jpg" alt="Portrait of Zahid Ali">
+      <div><small class="up d1" data-t="heroK">BIM Coordinator · Architect · Riyadh</small><h1 class="up d2" data-t="name">Zahid Ali</h1>
+      <p class="up d3" data-t="heroP">Coordinating architecture, structure, MEP, facade and interior models on Saudi giga-projects, from first clash run to client approval.</p>
+      <div class="up d4" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#projects" data-t="seeProj">See projects</a><a class="btn o cvdl" href="assets/Zahid_Ali_CV.pdf" download data-goatcounter-click="cv-download" data-t="dlCv">Download CV (PDF)</a></div></div>
+      <img class="me up d5" src="assets/portrait.jpg" alt="Portrait of Zahid Ali" data-ta="portrait">
     </div>
     <span class="scrollcue" aria-hidden="true"></span>
   </header>
   <div class="stats" id="stats"></div>
   <div class="band"><div class="wrap">
-    <h2 class="rv">Work</h2>
-    <p class="lead rv">Federated models, clash reviews, facade packages, my own Revit and Navisworks tools, and earlier architectural design.</p>
-    <div class="filters rv" id="filters" role="group" aria-label="Filter work"></div>
+    <h2 class="rv" data-t="tWork">Work</h2>
+    <p class="lead rv" data-t="workLead">Federated models, clash reviews, facade packages, my own Revit and Navisworks tools, and earlier architectural design.</p>
+    <div class="filters rv" id="filters" role="group" aria-label="Filter work" data-ta="filterL"></div>
     <div class="masonry" id="grid"></div>
   </div></div>
 </section>
 
 <section class="view" id="v-projects" data-v="projects">
   <div class="band"><div class="wrap">
-    <h2 class="rv">Projects and my role</h2>
-    <p class="lead rv">Four Saudi projects, what I was responsible for, and what it delivered.</p>
+    <h2 class="rv" data-t="projH">Projects and my role</h2>
+    <p class="lead rv" data-t="projLead">Four Saudi projects, what I was responsible for, and what it delivered.</p>
     <div id="plist"></div>
     <div class="tools rv" id="tools"></div>
   </div></div>
@@ -192,15 +210,15 @@ footer p{margin:8px 0 0}
 
 <section class="view" id="v-cv" data-v="cv">
   <div class="band"><div class="wrap">
-    <h2 class="rv">Curriculum vitae</h2>
+    <div class="cvhead"><h2 class="rv" data-t="cvH">Curriculum vitae</h2><a class="btn rv cvdl" href="assets/Zahid_Ali_CV.pdf" download data-goatcounter-click="cv-download" data-t="dlCv">Download CV (PDF)</a></div>
     <p class="lead rv" id="summary"></p>
     <div class="cvg">
       <div><div class="time rv" id="time"><span class="bar"></span></div></div>
       <div>
-        <div class="card rv"><h3>Certifications</h3><div id="certs"></div></div>
-        <div class="card rv" style="--dl:.1s"><h3>Software</h3><div class="chips" id="sw"></div></div>
-        <div class="card rv" style="--dl:.2s"><h3>Expertise</h3><div class="chips" id="sk"></div></div>
-        <div class="card rv" style="--dl:.3s"><h3>Languages</h3><p style="margin:0">English (professional) · Urdu (native)</p></div>
+        <div class="card rv"><h3 data-t="certH">Certifications</h3><div id="certs"></div></div>
+        <div class="card rv" style="--dl:.1s"><h3 data-t="swH">Software</h3><div class="chips" id="sw"></div></div>
+        <div class="card rv" style="--dl:.2s"><h3 data-t="skH">Expertise</h3><div class="chips" id="sk"></div></div>
+        <div class="card rv" style="--dl:.3s"><h3 data-t="langH">Languages</h3><p style="margin:0" data-t="langs">English (professional) · Urdu (native)</p></div>
       </div>
     </div>
   </div></div>
@@ -208,72 +226,114 @@ footer p{margin:8px 0 0}
 </main>
 
 <footer class="band" id="contact"><div class="wrap">
-  <div><h2>Let's work together</h2><p>Available for BIM coordination roles across Saudi Arabia and the GCC.<br><span id="mail"></span></p></div>
-  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" id="mailbtn" href="#">Email me</a><a class="btn o" id="li" href="#">LinkedIn</a></div>
+  <div><h2 data-t="ftH">Let's work together</h2><p><span data-t="ftP">Available for BIM coordination roles across Saudi Arabia and the GCC.</span><br><span id="mail"></span></p></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" id="mailbtn" href="#" data-t="mailMe">Email me</a><a class="btn o cvdl" href="assets/Zahid_Ali_CV.pdf" download data-goatcounter-click="cv-download" data-t="dlCv">Download CV (PDF)</a><a class="btn o" id="li" href="#">LinkedIn</a></div>
 </div></footer>
 
-<div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
-  <button class="btn o x" id="lbx" type="button">Close</button>
-  <button class="cbtn p" id="lbp" type="button" aria-label="Previous image">‹</button>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" data-ta="viewer">
+  <button class="btn o x" id="lbx" type="button" data-t="close">Close</button>
+  <button class="cbtn p" id="lbp" type="button" aria-label="Previous image" data-ta="prev"></button>
   <figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure>
-  <button class="cbtn n" id="lbn" type="button" aria-label="Next image">›</button>
+  <button class="cbtn n" id="lbn" type="button" aria-label="Next image" data-ta="next"></button>
 </div>
 
 <script src="data.js"></script>
+<script src="data-ar.js"></script>
+<script src="assets/w/imgw.js"></script>
 <script>
 {
 document.documentElement.classList.add('js');
-const S=window.SITE,$=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const EN=window.SITE,$=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,CI=EN.clientImages!==false,IW=window.IMGW||{};
 
-/* content */
-$('stats').innerHTML=S.stats.map(([n,l],i)=>`<div class="rv" style="--dl:${i*.08}s"><b data-n="${e(n)}">${e(n)}</b><span>${e(l)}</span></div>`).join('');
-const P=Object.fromEntries(S.projects.map(p=>[p.id,p])),items=[];
-const CI=S.clientImages!==false;
-if(CI){P.aquarabia.imgs.forEach(([f,c])=>items.push([f,c,'Aquarabia, Qiddiya','coord']));
-P.motorsport.imgs.forEach(([f,c])=>items.push([f,c,'Motorsport complex, Qiddiya','coord']));
-P.amaala.imgs.forEach(([f,c],i)=>items.push([f,c,'Four Seasons AMAALA',i==0?'coord':'facade']));
-P.amaala.sheets.forEach(([f,c])=>items.push([f,c+' · shop drawing','Four Seasons AMAALA','facade']));
-P.souq7.imgs.forEach(([f,c])=>items.push([f,c,'SOUQ 7, Jeddah','coord']));}
-S.tools.imgs.forEach(([f,c])=>items.push([f,c,'Quick Tools','tools']));
-S.design.forEach(([f,t,p])=>items.push([f,t,p,'design']));
-const cats=[['all','All work'],['coord','Coordination'],['facade','Facades and shop drawings'],['tools','Quick Tools'],['design','Architectural design']].filter(([k])=>k=='all'||items.some(i=>i[3]==k));
-$('filters').innerHTML=cats.map(([k,l])=>`<button type="button" data-k="${k}">${e(l)}<sup>${k=='all'?items.length:items.filter(i=>i[3]==k).length}</sup></button>`).join('');
-let shown=[];
-const drawGrid=k=>{shown=items.filter(i=>k=='all'||i[3]==k);
-  $('grid').innerHTML=shown.map(([f,c,p],i)=>`<figure style="--i:${i}" data-i="${i}" tabindex="0"><div class="ph"><img loading="lazy" src="assets/${e(f)}" alt="${e(c)}"></div><figcaption><b>${e(c)}</b><span>${e(p)}</span></figcaption></figure>`).join('');
-  document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==k))};
-drawGrid('all');
-$('filters').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||b.getAttribute('aria-pressed')=='true')return;
-  const g=$('grid');if(RM){drawGrid(b.dataset.k);return}g.classList.add('out');setTimeout(()=>{drawGrid(b.dataset.k);g.classList.remove('out')},230)});
+/* language */
+const T={
+ en:{name:'Zahid Ali',title:'Zahid Ali · BIM Coordinator',tWork:'Work',tProj:'Projects',tCv:'CV',contact:'Contact',heroK:'BIM Coordinator · Architect · Riyadh',
+  heroP:'Coordinating architecture, structure, MEP, facade and interior models on Saudi giga-projects, from first clash run to client approval.',
+  seeProj:'See projects',dlCv:'Download CV (PDF)',portrait:'Portrait of Zahid Ali',workLead:'Federated models, clash reviews, facade packages, my own Revit and Navisworks tools, and earlier architectural design.',filterL:'Filter work',
+  projH:'Projects and my role',projLead:'Four Saudi projects, what I was responsible for, and what it delivered.',cvH:'Curriculum vitae',certH:'Certifications',swH:'Software',skH:'Expertise',langH:'Languages',
+  langs:'English (professional) · Urdu (native)',ftH:"Let's work together",ftP:'Available for BIM coordination roles across Saudi Arabia and the GCC.',mailMe:'Email me',close:'Close',viewer:'Image viewer',prev:'Previous image',next:'Next image',
+  all:'All work',coord:'Coordination',facade:'Facades and shop drawings',tools:'Quick Tools',design:'Architectural design',sd:' · shop drawing',did:'What I did',live:'Ongoing',own:'Own software',video:'Quick Tools in use',
+  gp:{aquarabia:'Aquarabia, Qiddiya',motorsport:'Motorsport complex, Qiddiya',amaala:'Four Seasons AMAALA',souq7:'SOUQ 7, Jeddah'},switchTo:'عربي',switchLang:'ar'},
+ ar:{name:'زاهد علي',title:'زاهد علي · منسّق BIM',tWork:'الأعمال',tProj:'المشاريع',tCv:'السيرة الذاتية',contact:'تواصل',heroK:'منسّق BIM · مهندس معماري · الرياض',
+  heroP:'أنسّق النماذج المعمارية والإنشائية والكهروميكانيكية ونماذج الواجهات والتصميم الداخلي في المشاريع السعودية الكبرى، من أول اختبار للتعارضات حتى اعتماد العميل.',
+  seeProj:'استعرض المشاريع',dlCv:'تحميل السيرة الذاتية (PDF بالإنجليزية)',portrait:'صورة زاهد علي',workLead:'نماذج موحّدة، ومراجعات تعارضات، وحزم واجهات، وأدواتي الخاصة لبرنامجي Revit وNavisworks، وأعمال تصميم معماري سابقة.',filterL:'تصفية الأعمال',
+  projH:'المشاريع ودوري فيها',projLead:'أربعة مشاريع سعودية، وما كنت مسؤولًا عنه فيها، وما حققته.',cvH:'السيرة الذاتية',certH:'الشهادات',swH:'البرامج',skH:'الخبرات',langH:'اللغات',
+  langs:'الإنجليزية (مهنية) · الأردية (اللغة الأم)',ftH:'لنعمل معًا',ftP:'متاح لأدوار تنسيق BIM في المملكة العربية السعودية ودول الخليج.',mailMe:'راسلني',close:'إغلاق',viewer:'عارض الصور',prev:'الصورة السابقة',next:'الصورة التالية',
+  all:'كل الأعمال',coord:'التنسيق',facade:'الواجهات والمخططات التنفيذية',tools:'Quick Tools',design:'التصميم المعماري',sd:' · مخطط تنفيذي',did:'ما قمت به',live:'قيد التنفيذ',own:'برمجيات خاصة',video:'Quick Tools أثناء الاستخدام',
+  gp:{aquarabia:'أكواريبيا، القدية',motorsport:'مجمع رياضة المحركات، القدية',amaala:'فورسيزونز أمالا',souq7:'سوق 7، جدة'},switchTo:'English',switchLang:'en'}};
+const isObj=x=>x&&typeof x=='object'&&!Array.isArray(x);
+const merge=(b,o)=>{if(o==null)return b;
+  if(Array.isArray(b)&&Array.isArray(o))return b.map((x,i)=>i>=o.length?x:Array.isArray(x)&&Array.isArray(o[i])&&o[i].length==x.length-1?[x[0],...o[i]]:isObj(x)?merge(x,o[i]):o[i]);
+  if(isObj(b)&&isObj(o)){const r={...b};for(const k in o)r[k]=k in b?merge(b[k],o[k]):o[k];return r}return o};
 
-const car=(key,list,fit)=>`<div class="car"><div class="track">${list.map(([f,c],i)=>`<figure data-i="${i}"><img loading="lazy" src="assets/${e(f)}" alt="${e(c)}"${fit?' style="object-fit:contain"':''}><figcaption>${e(c)}</figcaption></figure>`).join('')}</div>
-<button class="cbtn p" type="button" aria-label="Previous image">‹</button><button class="cbtn n" type="button" aria-label="Next image">›</button>
+/* images: WebP with phone sizes, JPG fallback */
+const base=f=>f.replace(/\.jpg$/,'');
+const pic=(f,alt,sizes,attrs='')=>{const w=IW[f],img=`<img ${attrs} src="assets/${e(f)}" alt="${e(alt)}">`;if(!w)return img;const full=w[w.length-1];
+  return `<picture><source type="image/webp" sizes="${sizes}" srcset="${w.map(x=>`assets/w/${e(base(f))}${x==full?'':'-'+x}.webp ${x}w`).join(', ')}">${img}</picture>`};
+const big=f=>IW[f]?`assets/w/${base(f)}.webp`:`assets/${f}`;
+
+let S,L,items=[],shown=[],lang;
+const car=(list,fit)=>`<div class="car"><div class="track">${list.map(([f,c])=>`<figure data-f="${e(f)}" data-c="${e(c)}">${pic(f,c,'(max-width:820px) 100vw, 700px','loading="lazy"'+(fit?' style="object-fit:contain"':''))}<figcaption>${e(c)}</figcaption></figure>`).join('')}</div>
+<button class="cbtn p" type="button" aria-label="${e(L.prev)}"></button><button class="cbtn n" type="button" aria-label="${e(L.next)}"></button>
 <div class="dots">${list.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div></div>`;
-$('plist').innerHTML=S.projects.map(p=>`<article class="proj${CI?'':' noimg'}">${CI?`<div class="rv">${car(p.id,p.imgs.concat(p.sheets||[]))}</div>`:''}
+const drawGrid=k=>{shown=items.filter(i=>k=='all'||i[3]==k);
+  $('grid').innerHTML=shown.map(([f,c,p],i)=>`<figure style="--i:${i}" data-i="${i}" tabindex="0"><div class="ph">${pic(f,c,'(max-width:700px) 100vw, 420px','loading="lazy"')}</div><figcaption><b>${e(c)}</b><span>${e(p)}</span></figcaption></figure>`).join('');
+  document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==k))};
+
+const render=lg=>{lang=lg;L=T[lg];S=lg=='ar'?merge(EN,window.SITE_AR):EN;
+  const h=document.documentElement;h.lang=lg;h.dir=lg=='ar'?'rtl':'ltr';document.title=L.title;
+  document.querySelectorAll('[data-t]').forEach(x=>x.textContent=L[x.dataset.t]);
+  document.querySelectorAll('[data-ta]').forEach(x=>x.setAttribute('aria-label',L[x.dataset.ta]));
+  document.querySelector('.me').alt=L.portrait;
+  const lb=$('lang');lb.textContent=L.switchTo;lb.lang=L.switchLang;
+  document.querySelectorAll('.cvdl').forEach(a=>a.href=S.cv);
+
+  $('stats').innerHTML=S.stats.map(([n,l],i)=>`<div class="rv" style="--dl:${i*.08}s"><b data-n="${e(n)}">${e(n)}</b><span>${e(l)}</span></div>`).join('');
+  const P=Object.fromEntries(S.projects.map(p=>[p.id,p]));items=[];
+  if(CI){P.aquarabia.imgs.forEach(([f,c])=>items.push([f,c,L.gp.aquarabia,'coord']));
+  P.motorsport.imgs.forEach(([f,c])=>items.push([f,c,L.gp.motorsport,'coord']));
+  P.amaala.imgs.forEach(([f,c],i)=>items.push([f,c,L.gp.amaala,i==0?'coord':'facade']));
+  P.amaala.sheets.forEach(([f,c])=>items.push([f,c+L.sd,L.gp.amaala,'facade']));
+  P.souq7.imgs.forEach(([f,c])=>items.push([f,c,L.gp.souq7,'coord']));}
+  S.tools.imgs.forEach(([f,c])=>items.push([f,c,'Quick Tools','tools']));
+  S.design.forEach(([f,t,p])=>items.push([f,t,p,'design']));
+  const cur=document.querySelector('#filters [aria-pressed=true]'),k0=cur?cur.dataset.k:'all';
+  $('filters').innerHTML=['all','coord','facade','tools','design'].filter(k=>k=='all'||items.some(i=>i[3]==k)).map(k=>`<button type="button" data-k="${k}">${e(L[k])}<sup>${k=='all'?items.length:items.filter(i=>i[3]==k).length}</sup></button>`).join('');
+  drawGrid(k0);
+
+  $('plist').innerHTML=S.projects.map(p=>`<article class="proj${CI?'':' noimg'}">${CI?`<div class="rv">${car(p.imgs.concat(p.sheets||[]))}</div>`:''}
 <div class="rv" style="--dl:.15s"><small class="k">${e(p.firm)} · ${e(p.period)}</small><h2>${e(p.title)}</h2><p class="pl">${e(p.place)}</p>
-<div class="meta">${/present/i.test(p.period)?'<span class="live">Ongoing</span>':''}<span>${e(p.role)}</span><span>${e(p.scope)}</span></div>
-${p.about?`<p class="about">${e(p.about)}</p>`:''}${p.facts?`<dl class="facts">${p.facts.map(([k,v])=>`<div><dt>${e(k)}</dt><dd>${e(v)}</dd></div>`).join('')}</dl>`:''}<h3 class="wid">What I did</h3><ul>${p.did.map(d=>`<li>${e(d)}</li>`).join('')}</ul>${p.link?`<a class="plink" href="${e(p.link[0])}" target="_blank" rel="noopener">${e(p.link[1])} ↗</a>`:''}<div class="figs">${(p.figs||[]).map(([n,l])=>`<div><b>${e(n)}</b><span>${e(l)}</span></div>`).join('')}</div></div></article>`).join('');
-$('tools').innerHTML=`<div><small style="color:var(--coral);font-weight:600">Own software</small><h2 style="margin:8px 0">Quick Tools</h2><p style="color:var(--mute);margin:0">${e(S.tools.intro)}</p><div class="tl2">${S.tools.items.map(([t,d])=>`<div><b>${e(t)}</b><p>${e(d)}</p></div>`).join('')}</div></div>${car('t',S.tools.imgs,true)}`;
+<div class="meta">${/present/i.test(EN.projects.find(x=>x.id==p.id).period)?`<span class="live">${e(L.live)}</span>`:''}<span>${e(p.role)}</span><span>${e(p.scope)}</span></div>
+${p.about?`<p class="about">${e(p.about)}</p>`:''}${p.facts?`<dl class="facts">${p.facts.map(([k,v])=>`<div><dt>${e(k)}</dt><dd>${e(v)}</dd></div>`).join('')}</dl>`:''}<h3 class="wid">${e(L.did)}</h3><ul>${p.did.map(d=>`<li>${e(d)}</li>`).join('')}</ul>${p.link?`<a class="plink" href="${e(p.link[0])}" target="_blank" rel="noopener">${e(p.link[1])} ↗</a>`:''}<div class="figs">${(p.figs||[]).map(([n,l])=>`<div><b>${e(n)}</b><span>${e(l)}</span></div>`).join('')}</div></div></article>`).join('');
+  const v=S.tools.video,vid=v?`<video class="qtv" src="${e(v)}" poster="assets/qt-revit-ribbon.jpg" muted loop playsinline preload="metadata" ${RM?'controls':'autoplay'} aria-label="${e(L.video)}"></video>`:'';
+  $('tools').innerHTML=`<div><small style="color:var(--coral);font-weight:600">${e(L.own)}</small><h2 style="margin:8px 0">Quick Tools</h2><p style="color:var(--mute);margin:0">${e(S.tools.intro)}</p><div class="tl2">${S.tools.items.map(([t,d])=>`<div><b>${e(t)}</b><p>${e(d)}</p></div>`).join('')}</div></div><div>${vid}${car(S.tools.imgs,true)}</div>`;
 
-$('summary').textContent=S.summary;
-$('time').insertAdjacentHTML('beforeend',S.career.map(([y,r,f,l])=>`<article><small>${e(y)}</small><h3>${e(r)}</h3><p>${e(f)} · ${e(l)}</p></article>`).join(''));
-$('certs').innerHTML=S.certs.map(([t,b])=>`<div class="cert"><b>${e(t)}</b><small>${e(b)}</small></div>`).join('');
-$('sw').innerHTML=S.software.map(s=>`<span>${e(s)}</span>`).join('');
-$('sk').innerHTML=S.skills.map(s=>`<span>${e(s)}</span>`).join('');
-$('mail').textContent=S.email;$('mailbtn').href='mailto:'+S.email;$('li').href=S.linkedin;
+  $('summary').textContent=S.summary;
+  $('time').querySelectorAll('article').forEach(a=>a.remove());
+  $('time').insertAdjacentHTML('beforeend',S.career.map(([y,r,f,l])=>`<article><small>${e(y)}</small><h3>${e(r)}</h3><p>${e(f)} · ${e(l)}</p></article>`).join(''));
+  $('certs').innerHTML=S.certs.map(([t,b])=>`<div class="cert"><b>${e(t)}</b><small>${e(b)}</small></div>`).join('');
+  $('sw').innerHTML=S.software.map(s=>`<span>${e(s)}</span>`).join('');
+  $('sk').innerHTML=S.skills.map(s=>`<span>${e(s)}</span>`).join('');
+  $('mail').textContent=S.email;$('mailbtn').href='mailto:'+S.email;$('li').href=S.linkedin;
 
-/* carousels */
-document.querySelectorAll('.car').forEach(c=>{const t=c.querySelector('.track'),d=[...c.querySelectorAll('.dots i')];
-  const go=s=>{const i=Math.round(t.scrollLeft/t.clientWidth),n=(i+s+d.length)%d.length;t.scrollTo({left:n*t.clientWidth,behavior:RM?'auto':'smooth'})};
-  c.querySelector('.cbtn.p').onclick=()=>go(-1);c.querySelector('.cbtn.n').onclick=()=>go(1);
-  t.addEventListener('scroll',()=>{const i=Math.round(t.scrollLeft/t.clientWidth);d.forEach((x,k)=>x.classList.toggle('on',k==i))},{passive:true})});
+  document.querySelectorAll('.car').forEach(c=>{const t=c.querySelector('.track'),d=[...c.querySelectorAll('.dots i')];
+    const go=s=>{const i=Math.round(t.scrollLeft/t.clientWidth),n=(i+s+d.length)%d.length;t.scrollTo({left:n*t.clientWidth,behavior:RM?'auto':'smooth'})};
+    c.querySelector('.cbtn.p').onclick=()=>go(-1);c.querySelector('.cbtn.n').onclick=()=>go(1);
+    t.addEventListener('scroll',()=>{const i=Math.round(t.scrollLeft/t.clientWidth);d.forEach((x,k)=>x.classList.toggle('on',k==i))},{passive:true})});
+};
 
 /* reveal and counters */
 const count=b=>{const m=b.dataset.n.match(/^([^\d]*)([\d.]+)(.*)$/);if(!m||RM)return;const end=+m[2],dec=(m[2].split('.')[1]||'').length,t0=performance.now();
   const tick=t=>{const k=Math.min(1,(t-t0)/1400),v=end*(1-(1-k)**3);b.textContent=m[1]+v.toFixed(dec)+m[3];if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)};
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll('b[data-n]').forEach(count);io.unobserve(x.target)}}),{threshold:.12,rootMargin:'0px 0px -30px 0px'}):null;
 const watch=root=>root.querySelectorAll('.rv:not(.in)').forEach(el=>io?io.observe(el):el.classList.add('in'));
+
+const q=new URLSearchParams(location.search).get('lang');let saved=null;try{saved=localStorage.getItem('lang')}catch(_){}
+render(q=='ar'||q=='en'?q:saved=='ar'?'ar':'en');
+
+$('filters').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||b.getAttribute('aria-pressed')=='true')return;
+  const g=$('grid');if(RM){drawGrid(b.dataset.k);return}g.classList.add('out');setTimeout(()=>{drawGrid(b.dataset.k);g.classList.remove('out')},230)});
 
 /* tabs and views */
 const views=['work','projects','cv'],tabs=[...document.querySelectorAll('#tabs a')],pill=$('pill');
@@ -286,12 +346,17 @@ const show=(v,first)=>{if(v==cur)return;
   if(first||RM){apply();return}
   if(document.startViewTransition)document.startViewTransition(apply);else{apply();const s=$('v-'+v);void s.offsetWidth;s.classList.add('anim')}};
 const route=first=>{const h=location.hash.slice(1);if(views.includes(h))show(h,first);else if(!cur)show('work',true)};
-addEventListener('hashchange',()=>route(false));route(true);
+addEventListener('hashchange',()=>{route(false);if(window.goatcounter&&goatcounter.count)goatcounter.count({path:location.pathname+location.hash})});route(true);
 addEventListener('resize',movePill);if(document.fonts)document.fonts.ready.then(movePill);
 watch(document.querySelector('.view.on'));
 
+/* language switch */
+$('lang').addEventListener('click',()=>{const nl=lang=='ar'?'en':'ar';try{localStorage.setItem('lang',nl)}catch(_){}
+  const apply=()=>{render(nl);movePill();watch($('v-'+cur));if(document.fonts)document.fonts.ready.then(movePill)};
+  if(document.startViewTransition&&!RM)document.startViewTransition(apply);else apply()});
+
 /* nav and hero parallax */
-const nav=$('nav'),hbg=$('hbg');if(!CI&&hbg.dataset.alt)hbg.src=hbg.dataset.alt;let busy=false;
+const nav=$('nav'),hbg=$('hbg');let busy=false;
 hbg.addEventListener('animationend',()=>{hbg.style.animation='none';hbg.style.opacity=.78});
 addEventListener('scroll',()=>{if(busy)return;busy=true;requestAnimationFrame(()=>{const y=scrollY;nav.classList.toggle('sc',y>20);if(!RM&&cur=='work'&&y<1000&&hbg.style.animation=='none')hbg.style.transform=`translateY(${y*.25}px)`;busy=false})},{passive:true});
 
@@ -301,15 +366,18 @@ const paint=()=>{const [src,c,p]=set[at],im=$('lbi');im.style.opacity=0;setTimeo
 const open=(list,i)=>{set=list;at=i;last=document.activeElement;paint();lb.classList.add('on');document.body.style.overflow='hidden';$('lbx').focus()};
 const close=()=>{lb.classList.remove('on');document.body.style.overflow='';if(last)last.focus()};
 const step=d=>{at=(at+d+set.length)%set.length;paint()};
-$('grid').addEventListener('click',ev=>{const f=ev.target.closest('figure');if(f)open(shown.map(([f,c,p])=>['assets/'+f,c,p]),+f.dataset.i)});
+$('grid').addEventListener('click',ev=>{const f=ev.target.closest('figure');if(f)open(shown.map(([f,c,p])=>[big(f),c,p]),+f.dataset.i)});
 $('grid').addEventListener('keydown',ev=>{const f=ev.target.closest('figure');if(f&&(ev.key=='Enter'||ev.key==' ')){ev.preventDefault();f.click()}});
 document.addEventListener('click',ev=>{const f=ev.target.closest('.track figure');if(!f)return;const figs=[...f.parentElement.children];
-  open(figs.map(x=>{const im=x.querySelector('img');return [im.src,im.alt,'']}),figs.indexOf(f))});
+  open(figs.map(x=>[big(x.dataset.f),x.dataset.c,'']),figs.indexOf(f))});
 $('lbx').onclick=close;$('lbp').onclick=()=>step(-1);$('lbn').onclick=()=>step(1);
 lb.addEventListener('click',ev=>{if(ev.target==lb)close()});
 document.addEventListener('keydown',ev=>{if(!lb.classList.contains('on'))return;if(ev.key=='Escape')close();if(ev.key=='ArrowLeft')step(-1);if(ev.key=='ArrowRight')step(1)});
 let sx=null;lb.addEventListener('touchstart',ev=>{sx=ev.touches[0].clientX},{passive:true});
 lb.addEventListener('touchend',ev=>{if(sx==null)return;const dx=ev.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)step(dx<0?1:-1);sx=null});
+
+/* analytics (GoatCounter, cookieless) */
+if(/^[a-z0-9-]+$/.test(EN.analytics||'')){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter=`https://${EN.analytics}.goatcounter.com/count`;document.body.appendChild(g)}
 }
 </script>
 </body>
