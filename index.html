@@ -313,7 +313,7 @@ ${p.about?`<p class="about">${e(p.about)}</p>`:''}${p.facts?`<dl class="facts">$
   $('time').querySelectorAll('article').forEach(a=>a.remove());
   $('time').insertAdjacentHTML('beforeend',S.career.map(([y,r,f,l])=>`<article><small>${e(y)}</small><h3>${e(r)}</h3><p>${e(f)} · ${e(l)}</p></article>`).join(''));
   $('certs').innerHTML=S.certs.map(([t,b])=>`<div class="cert"><b>${e(t)}</b><small>${e(b)}</small></div>`).join('');
-  $('sw').innerHTML=S.software.map(s=>`<span>${e(s)}</span>`).join('');
+  $('sw').innerHTML=S.software.map(s=>`<span dir="ltr">${e(s)}</span>`).join('');
   $('sk').innerHTML=S.skills.map(s=>`<span>${e(s)}</span>`).join('');
   $('mail').textContent=S.email;$('mailbtn').href='mailto:'+S.email;$('li').href=S.linkedin;
 
