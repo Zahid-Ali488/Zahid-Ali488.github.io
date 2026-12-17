@@ -7,6 +7,7 @@ window.SITE = {
   email: "shamicreators488@gmail.com",
   linkedin: "https://www.linkedin.com/in/zahid-ali-34036021b",
   cv: "assets/Zahid_Ali_CV.pdf",
+  portfolio: "assets/Zahid_Ali_Portfolio.pdf",
   // GoatCounter site code (e.g. "zahidali"); leave empty for no analytics
   analytics: "zahid-ali488",
   summary: "I coordinate architectural, structural, MEP, facade and interior models on Saudi giga-projects at Qiddiya and Red Sea Global. I run clash detection in Navisworks and Revizto, manage model information against client requirements, and take models through consultant and client review to approval. I also build my own Revit and Navisworks tools to make coordination faster.",

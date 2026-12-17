@@ -210,7 +210,7 @@ picture{display:contents}
 
 <section class="view" id="v-cv" data-v="cv">
   <div class="band"><div class="wrap">
-    <div class="cvhead"><h2 class="rv" data-t="cvH">Curriculum vitae</h2><a class="btn rv cvdl" href="assets/Zahid_Ali_CV.pdf" download data-goatcounter-click="cv-download" data-t="dlCv">Download CV (PDF)</a></div>
+    <div class="cvhead"><h2 class="rv" data-t="cvH">Curriculum vitae</h2><div class="rv" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn o pfdl" href="assets/Zahid_Ali_Portfolio.pdf" download data-goatcounter-click="portfolio-download" data-t="dlPf">Download portfolio (PDF)</a><a class="btn cvdl" href="assets/Zahid_Ali_CV.pdf" download data-goatcounter-click="cv-download" data-t="dlCv">Download CV (PDF)</a></div></div>
     <p class="lead rv" id="summary"></p>
     <div class="cvg">
       <div><div class="time rv" id="time"><span class="bar"></span></div></div>
@@ -227,7 +227,7 @@ picture{display:contents}
 
 <footer class="band" id="contact"><div class="wrap">
   <div><h2 data-t="ftH">Let's work together</h2><p><span data-t="ftP">Available for BIM coordination roles across Saudi Arabia and the GCC.</span><br><span id="mail"></span></p></div>
-  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" id="mailbtn" href="#" data-t="mailMe">Email me</a><a class="btn o cvdl" href="assets/Zahid_Ali_CV.pdf" download data-goatcounter-click="cv-download" data-t="dlCv">Download CV (PDF)</a><a class="btn o" id="li" href="#">LinkedIn</a></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" id="mailbtn" href="#" data-t="mailMe">Email me</a><a class="btn o cvdl" href="assets/Zahid_Ali_CV.pdf" download data-goatcounter-click="cv-download" data-t="dlCv">Download CV (PDF)</a><a class="btn o pfdl" href="assets/Zahid_Ali_Portfolio.pdf" download data-goatcounter-click="portfolio-download" data-t="dlPf">Download portfolio (PDF)</a><a class="btn o" id="li" href="#">LinkedIn</a></div>
 </div></footer>
 
 <div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" data-ta="viewer">
@@ -250,14 +250,14 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,CI=EN.clientImag
 const T={
  en:{name:'Zahid Ali',title:'Zahid Ali · BIM Coordinator',tWork:'Work',tProj:'Projects',tCv:'CV',contact:'Contact',heroK:'BIM Coordinator · Architect · Riyadh',
   heroP:'Coordinating architecture, structure, MEP, facade and interior models on Saudi giga-projects, from first clash run to client approval.',
-  seeProj:'See projects',dlCv:'Download CV (PDF)',portrait:'Portrait of Zahid Ali',workLead:'Federated models, clash reviews, facade packages, my own Revit and Navisworks tools, and earlier architectural design.',filterL:'Filter work',
+  seeProj:'See projects',dlCv:'Download CV (PDF)',dlPf:'Download portfolio (PDF)',portrait:'Portrait of Zahid Ali',workLead:'Federated models, clash reviews, facade packages, my own Revit and Navisworks tools, and earlier architectural design.',filterL:'Filter work',
   projH:'Projects and my role',projLead:'Four Saudi projects, what I was responsible for, and what it delivered.',cvH:'Curriculum vitae',certH:'Certifications',swH:'Software',skH:'Expertise',langH:'Languages',
   langs:'English (professional) · Urdu (native)',ftH:"Let's work together",ftP:'Available for BIM coordination roles across Saudi Arabia and the GCC.',mailMe:'Email me',close:'Close',viewer:'Image viewer',prev:'Previous image',next:'Next image',
   all:'All work',coord:'Coordination',facade:'Facades and shop drawings',tools:'Quick Tools',design:'Architectural design',sd:' · shop drawing',did:'What I did',live:'Ongoing',own:'Own software',video:'Quick Tools in use',
   gp:{aquarabia:'Aquarabia, Qiddiya',motorsport:'Motorsport complex, Qiddiya',amaala:'Four Seasons AMAALA',souq7:'SOUQ 7, Jeddah'},switchTo:'عربي',switchLang:'ar'},
  ar:{name:'زاهد علي',title:'زاهد علي · منسّق BIM',tWork:'الأعمال',tProj:'المشاريع',tCv:'السيرة الذاتية',contact:'تواصل',heroK:'منسّق BIM · مهندس معماري · الرياض',
   heroP:'أنسّق النماذج المعمارية والإنشائية والكهروميكانيكية ونماذج الواجهات والتصميم الداخلي في المشاريع السعودية الكبرى، من أول اختبار للتعارضات حتى اعتماد العميل.',
-  seeProj:'استعرض المشاريع',dlCv:'تحميل السيرة الذاتية (PDF بالإنجليزية)',portrait:'صورة زاهد علي',workLead:'نماذج موحّدة، ومراجعات تعارضات، وحزم واجهات، وأدواتي الخاصة لبرنامجي Revit وNavisworks، وأعمال تصميم معماري سابقة.',filterL:'تصفية الأعمال',
+  seeProj:'استعرض المشاريع',dlCv:'تحميل السيرة الذاتية (PDF بالإنجليزية)',dlPf:'تحميل ملف الأعمال (PDF بالإنجليزية)',portrait:'صورة زاهد علي',workLead:'نماذج موحّدة، ومراجعات تعارضات، وحزم واجهات، وأدواتي الخاصة لبرنامجي Revit وNavisworks، وأعمال تصميم معماري سابقة.',filterL:'تصفية الأعمال',
   projH:'المشاريع ودوري فيها',projLead:'أربعة مشاريع سعودية، وما كنت مسؤولًا عنه فيها، وما حققته.',cvH:'السيرة الذاتية',certH:'الشهادات',swH:'البرامج',skH:'الخبرات',langH:'اللغات',
   langs:'الإنجليزية (مهنية) · الأردية (اللغة الأم)',ftH:'لنعمل معًا',ftP:'متاح لأدوار تنسيق BIM في المملكة العربية السعودية ودول الخليج.',mailMe:'راسلني',close:'إغلاق',viewer:'عارض الصور',prev:'الصورة السابقة',next:'الصورة التالية',
   all:'كل الأعمال',coord:'التنسيق',facade:'الواجهات والمخططات التنفيذية',tools:'Quick Tools',design:'التصميم المعماري',sd:' · مخطط تنفيذي',did:'ما قمت به',live:'قيد التنفيذ',own:'برمجيات خاصة',video:'Quick Tools أثناء الاستخدام',
@@ -287,7 +287,7 @@ const render=lg=>{lang=lg;L=T[lg];S=lg=='ar'?merge(EN,window.SITE_AR):EN;
   document.querySelectorAll('[data-ta]').forEach(x=>x.setAttribute('aria-label',L[x.dataset.ta]));
   document.querySelector('.me').alt=L.portrait;
   const lb=$('lang');lb.textContent=L.switchTo;lb.lang=L.switchLang;
-  document.querySelectorAll('.cvdl').forEach(a=>a.href=S.cv);
+  document.querySelectorAll('.cvdl').forEach(a=>a.href=S.cv);document.querySelectorAll('.pfdl').forEach(a=>{a.href=S.portfolio||'';a.hidden=!S.portfolio});
 
   $('stats').innerHTML=S.stats.map(([n,l],i)=>`<div class="rv" style="--dl:${i*.08}s"><b data-n="${e(n)}">${e(n)}</b><span>${e(l)}</span></div>`).join('');
   const P=Object.fromEntries(S.projects.map(p=>[p.id,p]));items=[];
