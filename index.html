@@ -107,14 +107,20 @@ a:focus-visible,button:focus-visible,figure:focus-visible{outline:3px solid #fff
 .plink{display:inline-flex;align-items:center;min-height:44px;color:var(--coral);font-weight:600;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}.plink:hover{border-color:var(--coral)}
 .meta .live{background:var(--coral)!important;color:#1b0d08;border-color:var(--coral)!important;font-weight:600}.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.meta span{background:var(--deep);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px}
 .mapc{margin-top:28px;background:var(--deep);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
-.mapc svg{display:block;width:100%;height:auto;direction:ltr}
+.mapc svg{display:block;width:100%;height:420px;direction:ltr}
+.mapc .mapv{min-width:0}
 .mapc .nb{fill:#0d3b42;stroke:#18505a;stroke-width:1}.mapc .sa{fill:#0e4850;stroke:#3d8a92;stroke-width:1.5}
 .mapc .city{font:500 12px Inter,'IBM Plex Sans Arabic',sans-serif;fill:#7fa6a3}.mapc .lbl{font:600 15px Inter,'IBM Plex Sans Arabic',sans-serif;fill:var(--ink)}
 .mapc .pin circle{fill:var(--coral)}.mapc .pin text{opacity:0;transition:opacity .4s}.mapc .pin.act text{opacity:1}
 .mapc .ring{fill:none;stroke:var(--coral)!important;fill-opacity:0;stroke-width:2;opacity:0}.mapc .pin.act .ring{opacity:1;animation:pulse 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes pulse{from{transform:scale(.4);opacity:1}to{transform:scale(2.6);opacity:0}}
 .mapc .cards{border-inline-start:1px solid var(--line);display:flex;flex-direction:column}
-.mapc .cards button{all:unset;cursor:pointer;display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line);transition:background .3s;position:relative}
+.mapc .mcard{position:relative;border-bottom:1px solid var(--line)}
+.mapc .det{position:absolute;inset-inline-end:12px;bottom:10px;font-size:13px;font-weight:600;color:var(--coral);text-decoration:none;padding:4px 6px;border-radius:6px}.mapc .det:hover{background:#0e4850}
+.mapc .more{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border:0;border-top:1px solid var(--line);background:var(--coral);color:#1b0d08;font:600 16px Inter,'IBM Plex Sans Arabic',sans-serif;cursor:pointer}
+.mapc .more i{display:inline-block;font-style:normal;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(4px)}}
+.mapc .cards button{all:unset;cursor:pointer;display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:center;padding:12px 16px 26px;transition:background .3s;position:relative;width:100%;box-sizing:border-box}
 .mapc .cards button.noimg{grid-template-columns:minmax(0,1fr)}
 .mapc .cards button:focus-visible{outline:3px solid #fff;outline-offset:-3px}
 .mapc .cards button::after{content:"";position:absolute;inset-inline-start:0;bottom:-1px;height:2px;width:0;background:var(--coral)}
@@ -122,7 +128,7 @@ a:focus-visible,button:focus-visible,figure:focus-visible{outline:3px solid #fff
 @keyframes prog{to{width:100%}}
 .mapc .cards picture{display:block;width:84px}.mapc .cards img{width:84px;height:60px;object-fit:cover;border-radius:8px}
 .mapc .cards small{color:var(--coral);font-weight:600;font-size:13px}.mapc .cards b{display:block;font-size:15px;line-height:1.3}.mapc .cards span{color:var(--mute);font-size:13px}
-@media(max-width:820px){.mapc{grid-template-columns:minmax(0,1fr)}.mapc .cards{border-inline-start:0;border-top:1px solid var(--line)}}
+@media(max-width:820px){.mapc{grid-template-columns:minmax(0,1fr)}.mapc .cards{border-inline-start:0;border-top:1px solid var(--line)}.mapc svg{height:250px}.mapc .cards button{grid-template-columns:56px minmax(0,1fr);padding:10px 14px 24px}.mapc .cards picture{width:56px}.mapc .cards img{width:56px;height:42px}}
 .car{position:relative}
 .track{direction:ltr;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px;scrollbar-width:none;background:#fff}
 .track::-webkit-scrollbar{display:none}
@@ -220,7 +226,7 @@ picture{display:contents}
 <section class="view" id="v-projects" data-v="projects">
   <div class="band"><div class="wrap">
     <h2 class="rv" data-t="projH">Projects and my role</h2>
-    <p class="lead rv" data-t="projLead">Four Saudi projects, what I was responsible for, and what it delivered.</p>
+    <p class="lead rv" data-t="projLead">Four Saudi projects on the map, with full details of my role and results below.</p>
     <div class="mapc rv" id="map"></div>
     <div id="plist"></div>
     <div class="tools rv" id="tools"></div>
@@ -271,17 +277,17 @@ const T={
  en:{name:'Zahid Ali',title:'Zahid Ali · BIM Coordinator',tWork:'Work',tProj:'Projects',tCv:'CV',contact:'Contact',heroK:'BIM Coordinator · Architect · Riyadh',
   heroP:'Coordinating architecture, structure, MEP, facade and interior models on Saudi giga-projects, from first clash run to client approval.',
   seeProj:'See projects',dlCv:'Download CV (PDF)',dlPf:'Download portfolio (PDF)',portrait:'Portrait of Zahid Ali',workLead:'Federated models, clash reviews, facade packages, my own Revit and Navisworks tools, and earlier architectural design.',filterL:'Filter work',
-  projH:'Projects and my role',projLead:'Four Saudi projects, what I was responsible for, and what it delivered.',cvH:'Curriculum vitae',certH:'Certifications',swH:'Software',skH:'Expertise',langH:'Languages',
+  projH:'Projects and my role',projLead:'Four Saudi projects on the map, with full details of my role and results below.',cvH:'Curriculum vitae',certH:'Certifications',swH:'Software',skH:'Expertise',langH:'Languages',
   langs:'English (professional) · Urdu (native)',ftH:"Let's work together",ftP:'Available for BIM coordination roles across Saudi Arabia and the GCC.',mailMe:'Email me',waMe:'WhatsApp me',callMe:'Call',close:'Close',viewer:'Image viewer',prev:'Previous image',next:'Next image',
   all:'All work',coord:'Coordination',facade:'Facades and shop drawings',tools:'Quick Tools',design:'Architectural design',sd:' · shop drawing',did:'What I did',live:'Ongoing',own:'Own software',video:'Quick Tools in use',
-  gp:{aquarabia:'Aquarabia, Qiddiya',motorsport:'Motorsport complex, Qiddiya',amaala:'Four Seasons AMAALA',souq7:'SOUQ 7, Jeddah'},switchTo:'عربي',switchLang:'ar',mapL:'Map tour of my projects in Saudi Arabia',pins:{jeddah:'Jeddah',alwajh:'Al Wajh',qiddiya:'Qiddiya'},cities:{}},
+  gp:{aquarabia:'Aquarabia, Qiddiya',motorsport:'Motorsport complex, Qiddiya',amaala:'Four Seasons AMAALA',souq7:'SOUQ 7, Jeddah'},switchTo:'عربي',switchLang:'ar',mapL:'Map tour of my projects in Saudi Arabia',det:'Details ↓',more:'See all {n} projects in detail',pins:{jeddah:'Jeddah',alwajh:'Al Wajh',qiddiya:'Qiddiya'},cities:{}},
  ar:{name:'زاهد علي',title:'زاهد علي · منسّق BIM',tWork:'الأعمال',tProj:'المشاريع',tCv:'السيرة الذاتية',contact:'تواصل',heroK:'منسّق BIM · مهندس معماري · الرياض',
   heroP:'أنسّق النماذج المعمارية والإنشائية والكهروميكانيكية ونماذج الواجهات والتصميم الداخلي في المشاريع السعودية الكبرى، من أول اختبار للتعارضات حتى اعتماد العميل.',
   seeProj:'استعرض المشاريع',dlCv:'تحميل السيرة الذاتية (PDF بالإنجليزية)',dlPf:'تحميل ملف الأعمال (PDF بالإنجليزية)',portrait:'صورة زاهد علي',workLead:'نماذج موحّدة، ومراجعات تعارضات، وحزم واجهات، وأدواتي الخاصة لبرنامجي Revit وNavisworks، وأعمال تصميم معماري سابقة.',filterL:'تصفية الأعمال',
-  projH:'المشاريع ودوري فيها',projLead:'أربعة مشاريع سعودية، وما كنت مسؤولًا عنه فيها، وما حققته.',cvH:'السيرة الذاتية',certH:'الشهادات',swH:'البرامج',skH:'الخبرات',langH:'اللغات',
+  projH:'المشاريع ودوري فيها',projLead:'أربعة مشاريع سعودية على الخريطة، وتفاصيل دوري ونتائجي أدناه.',cvH:'السيرة الذاتية',certH:'الشهادات',swH:'البرامج',skH:'الخبرات',langH:'اللغات',
   langs:'الإنجليزية (مهنية) · الأردية (اللغة الأم)',ftH:'لنعمل معًا',ftP:'متاح لأدوار تنسيق BIM في المملكة العربية السعودية ودول الخليج.',mailMe:'راسلني بالبريد',waMe:'راسلني على واتساب',callMe:'اتصل بي',close:'إغلاق',viewer:'عارض الصور',prev:'الصورة السابقة',next:'الصورة التالية',
   all:'كل الأعمال',coord:'التنسيق',facade:'الواجهات والمخططات التنفيذية',tools:'Quick Tools',design:'التصميم المعماري',sd:' · مخطط تنفيذي',did:'ما قمت به',live:'قيد التنفيذ',own:'برمجيات خاصة',video:'Quick Tools أثناء الاستخدام',
-  gp:{aquarabia:'أكواريبيا، القدية',motorsport:'مجمع رياضة المحركات، القدية',amaala:'فورسيزونز أمالا',souq7:'سوق 7، جدة'},switchTo:'English',switchLang:'en',mapL:'جولة على خريطة مشاريعي في المملكة العربية السعودية',pins:{jeddah:'جدة',alwajh:'الوجه',qiddiya:'القدية'},cities:{Riyadh:'الرياض',Jeddah:'جدة',Makkah:'مكة المكرمة',Madinah:'المدينة المنورة',Dammam:'الدمام',Tabuk:'تبوك',Abha:'أبها'}}};
+  gp:{aquarabia:'أكواريبيا، القدية',motorsport:'مجمع رياضة المحركات، القدية',amaala:'فورسيزونز أمالا',souq7:'سوق 7، جدة'},switchTo:'English',switchLang:'en',mapL:'جولة على خريطة مشاريعي في المملكة العربية السعودية',det:'التفاصيل ↓',more:'شاهد تفاصيل المشاريع الأربعة',pins:{jeddah:'جدة',alwajh:'الوجه',qiddiya:'القدية'},cities:{Riyadh:'الرياض',Jeddah:'جدة',Makkah:'مكة المكرمة',Madinah:'المدينة المنورة',Dammam:'الدمام',Tabuk:'تبوك',Abha:'أبها'}}};
 const isObj=x=>x&&typeof x=='object'&&!Array.isArray(x);
 const merge=(b,o)=>{if(o==null)return b;
   if(Array.isArray(b)&&Array.isArray(o))return b.map((x,i)=>i>=o.length?x:Array.isArray(x)&&Array.isArray(o[i])&&o[i].length==x.length-1?[x[0],...o[i]]:isObj(x)?merge(x,o[i]):o[i]);
@@ -322,7 +328,7 @@ const render=lg=>{lang=lg;L=T[lg];S=lg=='ar'?merge(EN,window.SITE_AR):EN;
   $('filters').innerHTML=['all','coord','facade','tools','design'].filter(k=>k=='all'||items.some(i=>i[3]==k)).map(k=>`<button type="button" data-k="${k}">${e(L[k])}<sup>${k=='all'?items.length:items.filter(i=>i[3]==k).length}</sup></button>`).join('');
   drawGrid(k0);
 
-  $('plist').innerHTML=S.projects.map(p=>`<article class="proj${CI?'':' noimg'}">${CI?`<div class="rv">${car(p.imgs.concat(p.sheets||[]))}</div>`:''}
+  $('plist').innerHTML=S.projects.map(p=>`<article id="p-${e(p.id)}" class="proj${CI?'':' noimg'}">${CI?`<div class="rv">${car(p.imgs.concat(p.sheets||[]))}</div>`:''}
 <div class="rv" style="--dl:.15s"><small class="k">${e(p.firm)} · ${e(p.period)}</small><h2>${e(p.title)}</h2><p class="pl">${e(p.place)}</p>
 <div class="meta">${/present/i.test(EN.projects.find(x=>x.id==p.id).period)?`<span class="live">${e(L.live)}</span>`:''}<span>${e(p.role)}</span><span>${e(p.scope)}</span></div>
 ${p.about?`<p class="about">${e(p.about)}</p>`:''}${p.facts?`<dl class="facts">${p.facts.map(([k,v])=>`<div><dt>${e(k)}</dt><dd>${e(v)}</dd></div>`).join('')}</dl>`:''}<h3 class="wid">${e(L.did)}</h3><ul>${p.did.map(d=>`<li>${e(d)}</li>`).join('')}</ul>${p.link?`<a class="plink" href="${e(p.link[0])}" target="_blank" rel="noopener">${e(p.link[1])} ↗</a>`:''}<div class="figs">${(p.figs||[]).map(([n,l])=>`<div><b>${e(n)}</b><span>${e(l)}</span></div>`).join('')}</div></div></article>`).join('');
@@ -350,8 +356,8 @@ const drawMap=()=>{const M=window.SAMAP,box=$('map');clearTimeout(mapT);cancelAn
   const PIN={souq7:'jeddah',amaala:'alwajh',aquarabia:'qiddiya',motorsport:'qiddiya'},IMG={souq7:'souq-render.jpg',amaala:'amaala-resort.jpg',aquarabia:'aqua-hero.jpg',motorsport:'motor-render.jpg'};
   const list=['souq7','amaala','aquarabia','motorsport'].map(id=>S.projects.find(p=>p.id==id)).filter(Boolean);
   const cityTxt=Object.entries(M.cities).filter(([n])=>n!='Riyadh'&&n!='Jeddah').map(([n,[x,y]])=>`<circle cx="${x}" cy="${y}" r="2.5" fill="#7fa6a3"/><text class="city" x="${x+6}" y="${y+4}">${e(L.cities[n]||n)}</text>`).join('');
-  box.innerHTML=`<svg viewBox="0 0 ${M.w} ${M.h}" role="img" aria-label="${e(L.mapL)}">${M.nb.map(d=>`<path class="nb" d="${d}"/>`).join('')}<path class="sa" d="${M.sa}"/>${cityTxt}${['jeddah','alwajh','qiddiya'].map(k=>{const [x,y]=M.pins[k];return `<g class="pin" data-k="${k}"><circle class="ring" cx="${x}" cy="${y}" r="14"/><circle cx="${x}" cy="${y}" r="7"/><text class="lbl" x="${x}" y="${y-18}" text-anchor="middle">${e(L.pins[k])}</text></g>`}).join('')}</svg>
-<div class="cards">${list.map((p,i)=>`<button type="button" data-i="${i}"${CI?'':' class="noimg"'}>${CI?pic(IMG[p.id],'','84px','loading="lazy"'):''}<div><small>${e(p.period)}</small><b>${e(p.title)}</b><span>${e(p.role)} · ${e(p.place)}</span></div></button>`).join('')}</div>`;
+  box.innerHTML=`<div class="mapv"><svg viewBox="0 0 ${M.w} ${M.h}" role="img" aria-label="${e(L.mapL)}">${M.nb.map(d=>`<path class="nb" d="${d}"/>`).join('')}<path class="sa" d="${M.sa}"/>${cityTxt}${['jeddah','alwajh','qiddiya'].map(k=>{const [x,y]=M.pins[k];return `<g class="pin" data-k="${k}"><circle class="ring" cx="${x}" cy="${y}" r="14"/><circle cx="${x}" cy="${y}" r="7"/><text class="lbl" x="${x}" y="${y-18}" text-anchor="middle">${e(L.pins[k])}</text></g>`}).join('')}</svg></div>
+<div class="cards">${list.map((p,i)=>`<div class="mcard"><button type="button" data-i="${i}"${CI?'':' class="noimg"'}>${CI?pic(IMG[p.id],'','84px','loading="lazy"'):''}<div><small>${e(p.period)}</small><b>${e(p.title)}</b><span>${e(p.role)} · ${e(p.place)}</span></div></button><a class="det" href="#projects" data-id="${p.id}">${e(L.det)}</a></div>`).join('')}</div><button type="button" class="more" data-id="">${e(L.more.replace('{n}',list.length))} <i aria-hidden="true">↓</i></button>`;
   const svg=box.querySelector('svg'),cards=box.querySelector('.cards'),full=[0,0,M.w,M.h];let vb=full.slice();
   const setVB=v=>{vb=v;svg.setAttribute('viewBox',v.map(n=>n.toFixed(1)).join(' '))};
   const fly=to=>{cancelAnimationFrame(mapA);if(RM){setVB(to);return}const from=vb.slice(),t0=performance.now();
@@ -359,10 +365,10 @@ const drawMap=()=>{const M=window.SAMAP,box=$('map');clearTimeout(mapT);cancelAn
   const go=n=>{const p=list[n],[x,y]=M.pins[PIN[p.id]],w=M.w*.55,h=M.h*.55;
     fly([Math.max(0,Math.min(M.w-w,x-w/2)),Math.max(0,Math.min(M.h-h,y-h/2)),w,h]);
     svg.querySelectorAll('.pin').forEach(g=>g.classList.toggle('act',g.dataset.k==PIN[p.id]));
-    cards.querySelectorAll('button').forEach((b,k)=>{b.classList.remove('act');if(k==n){void b.offsetWidth;b.classList.add('act')}});
+    cards.querySelectorAll('.cards button').forEach((b,k)=>{b.classList.remove('act');if(k==n){void b.offsetWidth;b.classList.add('act')}});
     clearTimeout(mapT);if(RM||!mapOn)return;
     mapT=setTimeout(()=>{if(n==list.length-1){fly(full);svg.querySelectorAll('.pin').forEach(g=>g.classList.add('act'));cards.querySelectorAll('button').forEach(b=>b.classList.remove('act'));mapT=setTimeout(()=>mapOn&&go(0),3000)}else go(n+1)},4000)};
-  cards.onclick=ev=>{const b=ev.target.closest('button');if(b)go(+b.dataset.i)};
+  box.onclick=ev=>{const d=ev.target.closest('[data-id]');if(d){ev.preventDefault();const t=d.dataset.id?$('p-'+d.dataset.id):$('plist');if(t)t.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});return}const b=ev.target.closest('.cards button');if(b)go(+b.dataset.i)};
   setVB(full);svg.querySelectorAll('.pin').forEach(g=>g.classList.add('act'));mapGo=go;if(mapOn)mapT=setTimeout(()=>go(0),RM?0:700)};
 
 /* reveal and counters */
