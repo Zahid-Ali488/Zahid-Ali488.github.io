@@ -5,6 +5,7 @@ window.SITE = {
   reg: "Saudi Council of Engineers (SCE) registered architect",
   location: "Riyadh, Saudi Arabia",
   email: "shamicreators488@gmail.com",
+  phone: "+966 59 531 4060",
   linkedin: "https://www.linkedin.com/in/zahid-ali-34036021b",
   cv: "assets/Zahid_Ali_CV.pdf",
   portfolio: "assets/Zahid_Ali_Portfolio.pdf",
